@@ -9,6 +9,7 @@
 | [0014-longest-common-prefix](https://github.com/amiisha11/leetcode-solutions/tree/master/0014-longest-common-prefix) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/amiisha11/leetcode-solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/amiisha11/leetcode-solutions/tree/master/0035-search-insert-position) |
+| [0064-minimum-path-sum](https://github.com/amiisha11/leetcode-solutions/tree/master/0064-minimum-path-sum) |
 ## Hash Table
 |  |
 | ------- |
@@ -36,6 +37,7 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/amiisha11/leetcode-solutions/tree/master/0005-longest-palindromic-substring) |
+| [0064-minimum-path-sum](https://github.com/amiisha11/leetcode-solutions/tree/master/0064-minimum-path-sum) |
 ## Manacher
 |  |
 | ------- |
@@ -44,4 +46,8 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/amiisha11/leetcode-solutions/tree/master/0014-longest-common-prefix) |
+## Matrix
+|  |
+| ------- |
+| [0064-minimum-path-sum](https://github.com/amiisha11/leetcode-solutions/tree/master/0064-minimum-path-sum) |
 <!---LeetCode Topics End-->
