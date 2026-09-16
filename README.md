@@ -10,6 +10,7 @@
 | [0014-longest-common-prefix](https://github.com/amiisha11/leetcode-solutions/tree/master/0014-longest-common-prefix) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/amiisha11/leetcode-solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/amiisha11/leetcode-solutions/tree/master/0035-search-insert-position) |
+| [0053-maximum-subarray](https://github.com/amiisha11/leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0064-minimum-path-sum](https://github.com/amiisha11/leetcode-solutions/tree/master/0064-minimum-path-sum) |
 | [0118-pascals-triangle](https://github.com/amiisha11/leetcode-solutions/tree/master/0118-pascals-triangle) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/amiisha11/leetcode-solutions/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
@@ -28,6 +29,7 @@
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/amiisha11/leetcode-solutions/tree/master/0004-median-of-two-sorted-arrays) |
+| [0053-maximum-subarray](https://github.com/amiisha11/leetcode-solutions/tree/master/0053-maximum-subarray) |
 ## Two Pointers
 |  |
 | ------- |
@@ -42,6 +44,7 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/amiisha11/leetcode-solutions/tree/master/0005-longest-palindromic-substring) |
+| [0053-maximum-subarray](https://github.com/amiisha11/leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0064-minimum-path-sum](https://github.com/amiisha11/leetcode-solutions/tree/master/0064-minimum-path-sum) |
 | [0118-pascals-triangle](https://github.com/amiisha11/leetcode-solutions/tree/master/0118-pascals-triangle) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/amiisha11/leetcode-solutions/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
