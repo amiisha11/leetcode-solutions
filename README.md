@@ -14,6 +14,7 @@
 | [0064-minimum-path-sum](https://github.com/amiisha11/leetcode-solutions/tree/master/0064-minimum-path-sum) |
 | [0118-pascals-triangle](https://github.com/amiisha11/leetcode-solutions/tree/master/0118-pascals-triangle) |
 | [1920-build-array-from-permutation](https://github.com/amiisha11/leetcode-solutions/tree/master/1920-build-array-from-permutation) |
+| [1929-concatenation-of-array](https://github.com/amiisha11/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/amiisha11/leetcode-solutions/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 ## Hash Table
 |  |
@@ -77,4 +78,5 @@
 |  |
 | ------- |
 | [1920-build-array-from-permutation](https://github.com/amiisha11/leetcode-solutions/tree/master/1920-build-array-from-permutation) |
+| [1929-concatenation-of-array](https://github.com/amiisha11/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 <!---LeetCode Topics End-->
