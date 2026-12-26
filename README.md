@@ -16,10 +16,12 @@
 | [1920-build-array-from-permutation](https://github.com/amiisha11/leetcode-solutions/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/amiisha11/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/amiisha11/leetcode-solutions/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
+| [3842-toggle-light-bulbs](https://github.com/amiisha11/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/amiisha11/leetcode-solutions/tree/master/0001-two-sum) |
+| [3842-toggle-light-bulbs](https://github.com/amiisha11/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
 |  |
 | ------- |
@@ -70,6 +72,7 @@
 |  |
 | ------- |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/amiisha11/leetcode-solutions/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
+| [3842-toggle-light-bulbs](https://github.com/amiisha11/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -79,4 +82,5 @@
 | ------- |
 | [1920-build-array-from-permutation](https://github.com/amiisha11/leetcode-solutions/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/amiisha11/leetcode-solutions/tree/master/1929-concatenation-of-array) |
+| [3842-toggle-light-bulbs](https://github.com/amiisha11/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
