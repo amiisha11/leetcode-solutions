@@ -28,6 +28,7 @@
 | [0004-median-of-two-sorted-arrays](https://github.com/amiisha11/leetcode-solutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/amiisha11/leetcode-solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/amiisha11/leetcode-solutions/tree/master/0035-search-insert-position) |
+| [0278-first-bad-version](https://github.com/amiisha11/leetcode-solutions/tree/master/0278-first-bad-version) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/amiisha11/leetcode-solutions/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 ## Divide and Conquer
 |  |
@@ -83,4 +84,8 @@
 | [1920-build-array-from-permutation](https://github.com/amiisha11/leetcode-solutions/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/amiisha11/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 | [3842-toggle-light-bulbs](https://github.com/amiisha11/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/amiisha11/leetcode-solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
